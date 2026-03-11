@@ -12,6 +12,7 @@ const RotaProtegida = ({ children }) => {
   // Se não tem usuário logado, manda pro login
   if (!user) {
     return <Navigate to="/login" replace />;
+    
   }
   return children;
 };
@@ -26,6 +27,7 @@ function AppRoutes() {
         <RotaProtegida>
           <Dashboard />
         </RotaProtegida>
+
       } />
       
       <Route path="/produtos" element={
@@ -44,6 +46,7 @@ function App() {
         <AppRoutes />
       </BrowserRouter>
     </AuthProvider>
+
   );
 }
 
